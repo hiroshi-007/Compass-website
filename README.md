@@ -1,6 +1,13 @@
 # Compass Website
 
-Modern landing page for **Compass — Universal Linux App Store**.
+
+# Compass — Universal Linux App Store
+
+[🌐 Visit the Compass Website](https://hiroshi-007.github.io/Compass-website/)
+
+Compass is a beginner-friendly universal Linux app store designed to make discovering and installing Linux applications easier across different distributions.
+
+It brings multiple package sources together into one simple interface and helps make the transition to Linux easier for new users.
 
 ## Included
 
