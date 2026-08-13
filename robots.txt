@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hiroshi-007.github.io/Compass-website/sitemap.xml
