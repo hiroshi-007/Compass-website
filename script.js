@@ -1,6 +1,9 @@
 const observer = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
-    if (entry.isIntersecting) entry.target.classList.add('show');
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    }
   });
 }, { threshold: 0.12 });
 
@@ -36,5 +39,13 @@ const setActive = () => {
   });
   navLinks.forEach((link) => link.classList.toggle('active', link.getAttribute('href') === `#${current}`));
 };
-window.addEventListener('scroll', setActive, { passive: true });
+let scrollQueued = false;
+window.addEventListener('scroll', () => {
+  if (scrollQueued) return;
+  scrollQueued = true;
+  requestAnimationFrame(() => {
+    setActive();
+    scrollQueued = false;
+  });
+}, { passive: true });
 setActive();

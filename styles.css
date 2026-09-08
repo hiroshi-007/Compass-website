@@ -173,3 +173,13 @@
 .roadmap-card p{margin:0;color:#8e9bb0;line-height:1.7;font-size:14px}
 .available{display:inline-block;margin-top:14px;padding:5px 9px;border-radius:999px;background:rgba(0,220,130,.1);border:1px solid rgba(0,220,130,.2);color:#55e8a4;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:850px){.roadmap-grid{grid-template-columns:1fr}.links a[href="#roadmap"]{display:none}}
+
+/* v2.5.2: retain the visual language while removing the most expensive continuous paints. */
+.grain{display:none}
+.bg-glow{filter:blur(72px);opacity:.11}
+.nav{background:rgba(4,10,18,.92);backdrop-filter:none}
+.hero-art::before,.hero-icon-shell{animation:none}
+.release-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;max-width:620px;margin-top:23px}.release-proof div{padding:10px 11px;border:1px solid rgba(126,196,255,.16);border-radius:11px;background:linear-gradient(145deg,rgba(23,64,111,.22),rgba(20,23,51,.25))}.release-proof b,.release-proof span{display:block}.release-proof b{font-size:10px;color:#d9efff}.release-proof span{margin-top:2px;font-size:9px;line-height:1.35;color:#92a9c3}
+@media(max-width:780px){.release-proof{max-width:560px;margin-left:auto;margin-right:auto}.release-proof div{text-align:left}}
+@media(max-width:540px){.release-proof{grid-template-columns:1fr}.release-proof div{text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn,.feature-card{transition:none}.hero-art::before,.hero-icon-shell{animation:none}}
