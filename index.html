@@ -1,31 +1,25 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Compass v2.5.2 is a beginner-friendly universal Linux app store with faster local search, clear installation progress, and simple system cleanup tools.">
-  <meta name="keywords" content="Compass, Linux app store, universal Linux app store, Linux software center, Flatpak, APT, DNF, Pacman, beginner Linux, switch to Linux">
-  <meta name="theme-color" content="#07101d">
-  <meta property="og:title" content="Compass — Universal Linux App Store">
-  <meta property="og:description" content="A smoother, beginner-friendly Linux app store with faster local search, clear install progress, and simple cleanup tools.">
-  <meta property="og:image" content="assets/compass-icon.jpg">
-  <meta property="og:type" content="website">
-  <title>Compass — Universal Linux App Store</title>
-  <link rel="canonical" href="https://hiroshi-007.github.io/Compass-website/">
-  <meta name="robots" content="index, follow">
-  <meta property="og:url" content="https://hiroshi-007.github.io/Compass-website/">
-  <meta property="og:site_name" content="Compass">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Compass — Universal Linux App Store">
-  <meta name="twitter:description" content="A smoother, beginner-friendly Linux app store with faster local search, clear install progress, and simple cleanup tools.">
-  <meta name="twitter:image" content="https://hiroshi-007.github.io/Compass-website/assets/compass-icon.jpg">
-
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Compass is a beginner-friendly universal Linux app store that brings multiple package sources — APT, DNF, Pacman, Zypper, Flatpak and more — into one interface." />
+  <meta name="keywords" content="Compass, Linux app store, universal Linux app store, Linux software center, Flatpak, APT, DNF, Pacman, beginner Linux, switch to Linux" />
+  <meta name="theme-color" content="#0a0908" />
+  <meta property="og:title" content="Compass — Universal Linux App Store" />
+  <meta property="og:description" content="One store. Multiple sources. Any Linux distro." />
+  <meta property="og:image" content="./src/assets/compass-icon.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://hiroshi-007.github.io/Compass-website/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Compass — Universal Linux App Store" />
+  <meta name="twitter:description" content="One store. Multiple sources. Any Linux distro." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Compass",
-    "softwareVersion": "2.5.2",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Linux",
     "description": "A beginner-friendly universal Linux app store that brings multiple software sources together in one interface.",
@@ -34,224 +28,14 @@
     "license": "https://opensource.org/license/mit/"
   }
   </script>
-  <link rel="icon" href="assets/compass-icon-transparent.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="./src/assets/compass-icon-transparent.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <title>Compass — Universal Linux App Store</title>
 </head>
 <body>
-  <div class="bg-glow glow-blue"></div>
-  <div class="bg-glow glow-purple"></div>
-  <div class="bg-glow glow-green"></div>
-  <div class="grain"></div>
-
-  <header class="nav" id="home">
-    <a class="brand" href="#home">
-      <img src="assets/compass-icon-transparent.png" alt="Compass icon">
-      <span><strong>Compass</strong><small>Universal Linux App Store</small></span>
-    </a>
-
-    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-
-    <nav class="links" aria-label="Main navigation">
-      <a class="active" href="#home">Home</a>
-      <a href="#features">Features</a>
-      <a href="#screenshots">Screenshots</a>
-      <a href="#debloat">Debloat</a>
-      <a href="#roadmap">Roadmap</a>
-      <a href="#install">Install</a>
-      <a href="#guide">Usage Guide</a>
-      <a href="#faq">FAQ</a>
-      <a href="https://github.com/hiroshi-007/Compass-Universal-linux-appstore" target="_blank" rel="noopener">GitHub</a>
-    </nav>
-
-    <a class="btn nav-download" href="https://github.com/hiroshi-007/Compass-Universal-linux-appstore/releases/latest">
-      <span>⇩</span> Download Now
-    </a>
-  </header>
-
-  <main>
-    <section class="hero section">
-      <div class="hero-copy reveal">
-        <div class="pill"><span class="dot"></span> Open Source · Beginner Friendly</div>
-        <h1>Compass</h1>
-        <h2>Universal Linux App Store</h2>
-        <p class="lead">One familiar place to discover, install and manage Linux applications from multiple software sources — without needing to learn the command line first.</p>
-        <div class="actions">
-          <a class="btn hero-btn" href="https://github.com/hiroshi-007/Compass-Universal-linux-appstore/releases/latest">⇩ <span>Download Compass<small>v2.5.2 for Linux</small></span></a>
-          <a class="btn ghost" href="https://github.com/hiroshi-007/Compass-Universal-linux-appstore" target="_blank" rel="noopener">◉ <span>View on GitHub</span></a>
-        </div>
-        <div class="trust-row">
-          <span>♧ Multi Source</span>
-          <span>♙ Distro Independent</span>
-          <span>⌘ Open Source</span>
-          <span>♢ Beginner Friendly</span>
-        </div>
-        <div class="release-proof" aria-label="Compass v2.5.2 experience improvements">
-          <div><b>Faster browsing</b><span>Smarter local package caching</span></div>
-          <div><b>Clearer installs</b><span>Live dependency progress</span></div>
-          <div><b>More control</b><span>Manage apps, libraries and cleanup</span></div>
-        </div>
-      </div>
-
-      <div class="hero-art reveal delay-1">
-        <div class="hero-aura aura-purple"></div>
-        <div class="hero-aura aura-blue"></div>
-        <div class="hero-aura aura-green"></div>
-        <div class="hero-icon-shell">
-          <div class="hero-icon-glow"></div>
-          <img src="assets/compass-icon-transparent.png" alt="Compass application icon">
-        </div>
-      </div>
-    </section>
-
-    <section class="section why" id="features">
-      <div class="section-head reveal">
-        <h2>Why <span>Compass?</span></h2>
-        <p>Linux has many ways to install software. Compass puts a familiar app-store experience on top of them.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card reveal"><div class="feature-icon blue-bg">▦</div><h3>Multiple Sources</h3><p>Bring applications from different Linux software sources into one place.</p></article>
-        <article class="feature-card reveal"><div class="feature-icon green-bg">◆</div><h3>Beginner Friendly</h3><p>A simple graphical experience for people who don't want to start with package-manager commands.</p></article>
-        <article class="feature-card reveal"><div class="feature-icon purple-bg">⌕</div><h3>Unified Search</h3><p>Search for an application once instead of checking several software centers separately.</p></article>
-        <article class="feature-card reveal"><div class="feature-icon orange-bg">↗</div><h3>Easier Linux Transition</h3><p>Moving from Windows, macOS or another OS? Compass gives you a familiar starting point while you learn Linux.</p></article>
-        <article class="feature-card debloat-card reveal"><div class="feature-icon cyan-bg">✦</div><h3>System Cleanup</h3><p>Review unused apps, package caches and temporary files, then decide what to remove from one beginner-friendly interface.</p><span class="available">Available in v2.5.2</span></article>
-      </div>
-    </section>
-
-    <section class="section debloat" id="debloat">
-      <div class="debloat-wrap reveal">
-        <div class="debloat-copy">
-          <div class="eyebrow">KEEP YOUR SYSTEM CLEAN</div>
-          <h2>Debloat Linux without hunting through packages.</h2>
-          <p>Compass can make system cleanup easier for newcomers by showing potentially unnecessary software in a clear, reviewable list. Instead of guessing what a package does, you can inspect it before deciding what to remove.</p>
-          <div class="debloat-points">
-            <div><span>✓</span><b>Scan</b><small>Find optional and potentially unnecessary software.</small></div>
-            <div><span>✓</span><b>Review</b><small>See what each item is before taking action.</small></div>
-            <div><span>✓</span><b>Clean up</b><small>Remove selected items through the appropriate package source.</small></div>
-          </div>
-          <div class="debloat-note"><strong>Safety first:</strong> Compass should never remove critical system components automatically. You stay in control of what gets removed.</div>
-        </div>
-        <div class="debloat-panel">
-          <div class="panel-glow"></div>
-          <div class="panel-top"><span>Compass · System Cleanup</span><span class="scan-status">● Ready to scan</span></div>
-          <div class="cleanup-item"><span class="fake-icon">◈</span><div><b>Optional language packs</b><small>Not required for your selected languages</small></div><button>Review</button></div>
-          <div class="cleanup-item"><span class="fake-icon">◇</span><div><b>Unused applications</b><small>Installed but not used recently</small></div><button>Review</button></div>
-          <div class="cleanup-item"><span class="fake-icon">▣</span><div><b>Old package cache</b><small>Safe-to-clean cache data</small></div><button>Review</button></div>
-          <div class="cleanup-footer"><span>3 items found</span><b>Review selected</b></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section roadmap" id="roadmap">
-      <div class="section-head reveal">
-        <div class="eyebrow">WHAT'S NEXT</div>
-        <h2>More Linux software, <span>one place.</span></h2>
-        <p>Compass is growing beyond today's supported sources. These upcoming features are planned to make Linux software management even more complete.</p>
-      </div>
-      <div class="roadmap-grid">
-        <article class="roadmap-card reveal">
-          <div class="roadmap-icon snap-bg">S</div>
-          <div class="roadmap-status">PLANNED</div>
-          <h3>Install Snap Apps</h3>
-          <p>Install and manage Snap applications directly from Compass, alongside the other software sources available on your system.</p>
-        </article>
-        <article class="roadmap-card reveal">
-          <div class="roadmap-icon library-bg">▤</div>
-          <div class="roadmap-status">PLANNED</div>
-          <h3>Smarter Library Guidance</h3>
-          <p>Keep improving library details and dependency guidance, so system maintenance stays understandable and safe.</p>
-        </article>
-        <article class="roadmap-card reveal">
-          <div class="roadmap-icon source-bg">◆</div>
-          <div class="roadmap-status">IN DEVELOPMENT</div>
-          <h3>More Software Sources</h3>
-          <p>Keep expanding the number of package sources Compass can bring together while presenting duplicate applications cleanly.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section transition" id="guide">
-      <div class="transition-wrap reveal">
-        <div>
-          <div class="eyebrow">MADE FOR NEW LINUX USERS</div>
-          <h2>Switching to Linux shouldn't feel like starting from zero.</h2>
-          <p>Compass is designed to reduce one of the biggest early hurdles: figuring out where your everyday applications live on Linux. Search visually, compare available sources and install without having to memorize commands.</p>
-          <div class="transition-points">
-            <div><b>01</b><span>Find familiar applications</span></div>
-            <div><b>02</b><span>Choose an available software source</span></div>
-            <div><b>03</b><span>Install and manage from one interface</span></div>
-          </div>
-        </div>
-        <div class="transition-visual">
-          <div class="os-pill"><span>Windows</span><i>→</i><strong>Linux</strong></div>
-          <div class="visual-card"><img src="assets/compass-icon-transparent.png" alt="Compass"><div><b>A familiar app-store experience</b><small>Learn Linux at your own pace.</small></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section screenshots" id="screenshots">
-      <div class="section-head reveal">
-        <div class="eyebrow">SCREENSHOTS</div>
-        <h2>See Compass <span>in action.</span></h2>
-        <p>Real views from the Compass app — discovery, search and installed applications.</p>
-      </div>
-      <div class="shot-feature reveal">
-        <div class="shot-caption"><span>01</span><div><b>Home</b><small>Discover apps and explore categories.</small></div></div>
-        <img src="assets/compass-home-icons.png" alt="Compass app home screen" loading="lazy">
-      </div>
-      <div class="shot-grid">
-        <figure class="shot-card reveal"><img src="assets/compass-search-icons.png" alt="Compass app search screen" loading="lazy"><figcaption><b>Unified Search</b><span>Find applications across sources.</span></figcaption></figure>
-        <figure class="shot-card reveal"><img src="assets/compass-installed-icons.png" alt="Compass installed applications screen" loading="lazy"><figcaption><b>Installed Apps</b><span>Keep track of the software you installed.</span></figcaption></figure>
-      </div>
-    </section>
-
-    <section class="section install" id="install">
-      <div class="section-head reveal"><div class="eyebrow">GET STARTED</div><h2>Install Compass in a few steps.</h2><p>No complicated setup flow — download, extract and launch the installer.</p></div>
-      <div class="steps">
-        <article class="step reveal"><div class="step-number">01</div><h3>Download</h3><p>Grab the latest Linux release from GitHub.</p><a href="https://github.com/hiroshi-007/Compass-Universal-linux-appstore/releases/latest">Open latest release →</a></article>
-        <article class="step reveal"><div class="step-number">02</div><h3>Extract</h3><p>Extract the downloaded archive into a folder you can access.</p><code>Compass-v2.5.2-Linux.zip</code></article>
-        <article class="step reveal"><div class="step-number">03</div><h3>Launch</h3><p>Run the included installer and follow the on-screen instructions.</p><code>./install.sh</code></article>
-      </div>
-      <div class="tip reveal"><strong>Tip</strong><span>If Linux blocks a script because it isn't executable, open a terminal in the extracted folder and run <code>chmod +x install-gui.sh install.sh</code> first.</span></div>
-    </section>
-
-    <section class="section usage">
-      <div class="section-head reveal"><div class="eyebrow">USAGE GUIDE</div><h2>How to use Compass.</h2><p>Once installed, the workflow is intentionally simple.</p></div>
-      <div class="usage-grid">
-        <div class="usage-step reveal"><span>1</span><div><b>Search</b><p>Type the application you are looking for in the search bar.</p></div></div>
-        <div class="usage-step reveal"><span>2</span><div><b>Compare sources</b><p>If multiple providers are available, choose the one that suits your system.</p></div></div>
-        <div class="usage-step reveal"><span>3</span><div><b>Install</b><p>Start the installation from Compass and let the underlying package source do the work.</p></div></div>
-        <div class="usage-step reveal"><span>4</span><div><b>Manage</b><p>Use the Installed section to find software you have already installed.</p></div></div>
-      </div>
-    </section>
-
-    <section class="section faq" id="faq">
-      <div class="section-head reveal"><div class="eyebrow">FAQ</div><h2>Questions, answered.</h2></div>
-      <div class="faq-list">
-        <details class="reveal"><summary>What is Compass?</summary><p>Compass is a universal Linux app store that provides one graphical place to discover and install applications from multiple software sources.</p></details>
-        <details class="reveal"><summary>Is Compass beginner friendly?</summary><p>Yes. It is designed to make software discovery feel familiar for people who are new to Linux, especially users transitioning from another operating system.</p></details>
-        <details class="reveal"><summary>Can Compass clean up Linux?</summary><p>Yes. Compass can help you review unused apps, caches and temporary files before you choose what to remove. It does not automatically remove critical system components.</p></details>
-        <details class="reveal"><summary>Will Compass support Snap apps?</summary><p>Snap support is on the roadmap. Compass currently focuses on supported native package managers and Flatpak.</p></details>
-        <details class="reveal"><summary>Does Compass work on every Linux distribution?</summary><p>Compass is designed to be distro-independent, but the exact sources available depend on your distribution and which package systems are installed and supported.</p></details>
-        <details class="reveal"><summary>Is Compass open source?</summary><p>Yes. The project is publicly developed on GitHub under the MIT License.</p></details>
-      </div>
-    </section>
-
-    <section class="section cta reveal">
-      <img src="assets/compass-icon-transparent.png" alt="Compass icon">
-      <div><div class="eyebrow">READY TO TRY IT?</div><h2>Start exploring Linux with Compass.</h2><p>Simple enough for newcomers. Powerful enough to grow with you.</p></div>
-      <a class="btn" href="https://github.com/hiroshi-007/Compass-Universal-linux-appstore/releases/latest">⇩ Download Compass</a>
-    </section>
-  </main>
-
-  <footer>
-    <a class="footer-brand" href="#home"><img src="assets/compass-icon-transparent.png" alt="Compass"><span><b>Compass</b><small>Universal Linux App Store</small></span></a>
-    <p>© 2026 Compass. Open source under the MIT License.</p>
-    <a href="https://github.com/hiroshi-007/Compass-Universal-linux-appstore" target="_blank" rel="noopener">GitHub ↗</a>
-  </footer>
-
-  <script src="script.js"></script>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
